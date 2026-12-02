@@ -1,0 +1,227 @@
+:root {
+  --color-dark-blue: #022b3a;
+  --color-teal: #1f7a8c;
+  --color-light-blue: #bfdbf7;
+  --color-ice-blue: #e1e5f2;
+  --color-white: #ffffff;
+  --font-main: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+*, *::before, *::after { 
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-light-blue);
+  font-family: var(--font-main);
+  color: var(--color-dark-blue);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Typografi */
+h1, h2, h3, h4 {
+  color: var(--color-dark-blue);
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.3em;
+}
+
+h1{
+    text-align:center;
+    font-size:2.2rem;
+    margin-top:2rem;
+    margin-bottom:2rem;
+    position:relative;
+}
+
+h1::after{
+    content:"";
+    display:block;
+    width:80px;
+    height:4px;
+    background:var(--color-teal);
+    margin:12px auto 0 auto;
+    border-radius:999px;
+}
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.4em;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: var(--color-teal);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Lenker */
+a {
+  color: var(--color-teal);
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-dark-blue);
+}
+
+/* Navigasjon */
+ul.nav {
+  list-style-type: none;
+  margin: 0;
+  padding: 12px;
+  background-color: var(--color-dark-blue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+ul.nav li {
+  flex: 1;
+  max-width: 120px;
+  text-align: center;
+}
+
+ul.nav li a {
+  display: block;
+  color: var(--color-ice-blue);
+  text-align: center;
+  padding: 10px 14px;
+  text-decoration: none;
+
+  border-radius: 6px; 
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+ul.nav li a:hover,
+ul.nav li a.active {
+  background-color: var(--color-teal);
+  color: var(--color-white);
+  border-color: var(--color-teal);
+}
+
+/* Layout for Main */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Kort-design (Containers) */
+.card {
+  background-color: var(--color-white);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(2, 43, 58, 0.08);
+}
+
+.result-card {
+  background-color: var(--color-ice-blue);
+  border-left: 5px solid var(--color-teal);
+}
+
+/* Tabell-styling */
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th {
+  background-color: var(--color-dark-blue);
+  color: var(--color-ice-blue);
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+}
+
+table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-ice-blue);
+  color: var(--color-dark-blue);
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+#EldsteElev {
+  color: var(--color-teal);
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  max-width: 900px;
+  margin: 40px auto 20px auto;
+  text-align: center;
+}
+
+footer a {
+  color: var(--color-dark-blue);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Mobil-tilpasning */
+@media screen and (max-width: 600px) {
+  ul.nav li {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+}
+
+.button {
+    background-color: var(--color-teal);
+    color: var(--color-white);
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 20px;
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+.button:hover {
+    background-color: var(--color-dark-blue);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 10px rgba(2, 43, 58, 0.2);
+}
