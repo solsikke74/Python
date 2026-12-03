@@ -38,3 +38,24 @@ document["Nedtellingbtn"].bind(
     "click",
     Nedtelling
 )
+
+from browser import document
+
+def start_spill(event):
+
+    passord = document["passord"].value
+
+    while passord != "python":
+        document["resultat"].text = (
+            "Feil passord! Skriv python."
+        )
+        return
+
+    document["resultat"].text = (
+        "Velkommen!"
+    )
+
+document["start"].bind(
+    "click",
+    start_spill
+)
