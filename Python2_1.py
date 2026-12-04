@@ -2,6 +2,7 @@ import random
 
 from browser import document #Lar Python finne og endre ting på nettsiden. 
 from browser import window #Lar Python vise meldinger og innholdsbokser. 
+
 hemmelig = random.randint(1, 100) #Hemmelige tallet som skal gjettes.
 
 def Opptelling(event):  # Kjører når knappen trykkes
