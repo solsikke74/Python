@@ -9,9 +9,13 @@ def AlleDyr(event):
         "hest"
     ]
 
-    print(alledyr)
+    tekst = ""
 
-    document["alledyr"].text = alledyr
+    for dyr in alledyr:
+        tekst = tekst + dyr + " "
+
+    document["alledyr"].text = tekst
+
 
 document["Alledyrbtn"].bind(
     "click",
